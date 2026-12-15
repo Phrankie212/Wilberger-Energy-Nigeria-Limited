@@ -23,28 +23,22 @@ export const navItems = [
 ] as const;
 
 export const images = {
-  hero:
-    "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=2400&q=80",
-  about:
-    "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1800&q=80",
-  solutions:
-    "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1800&q=80",
-  technology:
-    "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1800&q=80",
-  projects:
-    "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1800&q=80",
-  sustainability:
-    "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1800&q=80",
-  investors:
-    "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=80",
-  contact:
-    "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1800&q=80",
-  gasPlant:
-    "https://images.unsplash.com/photo-1413882353314-73389f63b6fd?auto=format&fit=crop&w=1600&q=80",
-  pipeline:
-    "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1600&q=80",
-  industrial:
-    "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=1600&q=80",
+  // Official banner photography from Frank (Project store)
+  hero: "/banners/banner-gas-station.jpg",
+  about: "/banners/banner-plant-dusk.jpg",
+  solutions: "/banners/banner-pipeline.jpg",
+  technology: "/banners/banner-pipeline.jpg",
+  projects: "/banners/banner-plant-dusk.jpg",
+  sustainability: "/banners/banner-gas-station.jpg",
+  investors: "/banners/banner-plant-dusk.jpg",
+  contact: "/banners/banner-pipeline.jpg",
+  gasPlant: "/banners/banner-gas-station.jpg",
+  pipeline: "/banners/banner-pipeline.jpg",
+  industrial: "/banners/banner-plant-dusk.jpg",
+  wordmark: "/assets/wilberger-wordmark.png",
+  wordmarkSource: "/assets/wilberger-logo-wordmark.png",
+  mark: "/assets/wilberger-logo-light.png",
+  markDark: "/assets/wilberger-logo.png",
 };
 
 export const solutions = [

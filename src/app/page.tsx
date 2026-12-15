@@ -11,27 +11,33 @@ export default function HomePage() {
         <div className="absolute inset-0">
           <Image
             src={images.hero}
-            alt="Industrial energy infrastructure at dusk"
+            alt="Gas processing equipment at a Wilberger Energy facility"
             fill
             priority
             sizes="100vw"
             className="hero-kenburns object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-navy-deep via-navy-deep/78 to-navy-deep/25" />
-          <div className="absolute inset-0 bg-gradient-to-t from-navy-deep via-transparent to-black/25" />
+          <div className="absolute inset-0 bg-gradient-to-r from-navy-deep via-navy-deep/80 to-navy-deep/30" />
+          <div className="absolute inset-0 bg-gradient-to-t from-navy-deep via-transparent to-black/20" />
         </div>
 
         <div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-5 pb-16 pt-28 md:px-8 md:pb-20">
-          <p className="animate-fade font-display text-4xl font-semibold leading-[0.95] tracking-[-0.02em] text-white md:text-6xl lg:text-7xl xl:text-[5.25rem]">
-            Wilberger
-            <span className="mt-1 block text-[0.55em] font-medium tracking-[0.18em] text-yellow uppercase">
-              Energy
-            </span>
-          </p>
-          <h1 className="animate-rise font-display mt-8 max-w-3xl text-2xl font-semibold leading-[1.15] tracking-tight text-text-light md:text-3xl lg:text-[2.15rem]">
+          {/* Brand wordmark only — headline is separate copy below */}
+          <div className="animate-fade">
+            <Image
+              src={images.wordmark}
+              alt="Wilberger Energy"
+              width={644}
+              height={210}
+              priority
+              className="h-auto w-[min(88vw,26rem)] md:w-[32rem] lg:w-[36rem]"
+            />
+          </div>
+
+          <h1 className="animate-rise font-display mt-8 max-w-3xl text-2xl font-semibold leading-[1.15] tracking-tight text-text-light md:text-3xl lg:text-[2.35rem]">
             {company.tagline}
           </h1>
-          <p className="animate-rise-delay-1 mt-5 max-w-2xl text-base leading-relaxed text-white/78 md:text-lg">
+          <p className="animate-rise-delay-1 mt-5 max-w-2xl text-base leading-relaxed text-white/80 md:text-lg">
             {company.supporting}
           </p>
           <div className="animate-rise-delay-2 mt-9 flex flex-wrap gap-3">
@@ -131,8 +137,8 @@ export default function HomePage() {
           <Reveal>
             <div className="relative aspect-[4/3] overflow-hidden">
               <Image
-                src={images.investors}
-                alt="Modern corporate towers representing partnership ambition"
+                src={images.industrial}
+                alt="Energy plant at dusk"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover"
