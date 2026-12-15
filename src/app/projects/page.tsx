@@ -74,7 +74,7 @@ export default function ProjectsPage() {
             {stages.map((item, index) => (
               <Reveal key={item.stage} delay={index * 90}>
                 <article className="border-t border-line pt-6">
-                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-mid">
+                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-blue">
                     {item.stage}
                   </p>
                   <h3 className="font-display mt-3 text-xl font-semibold text-ink">
@@ -109,7 +109,7 @@ export default function ProjectsPage() {
                     </h3>
                     <p className="mt-2 text-sm text-ink-soft">{item.focus}</p>
                   </div>
-                  <p className="text-sm font-medium text-teal">{item.status}</p>
+                  <p className="text-sm font-medium text-navy">{item.status}</p>
                   <p className="text-sm text-steel">{item.note}</p>
                 </article>
               </Reveal>

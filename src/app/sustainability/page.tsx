@@ -63,7 +63,7 @@ export default function SustainabilityPage() {
         </div>
       </section>
 
-      <section className="bg-teal text-white">
+      <section className="bg-navy text-white">
         <div className="mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-24">
           <Reveal>
             <SectionHeading

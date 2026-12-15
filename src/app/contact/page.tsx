@@ -31,7 +31,7 @@ export default function ContactPage() {
             />
             <dl className="mt-10 space-y-6 text-sm md:text-base">
               <div>
-                <dt className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-mid">
+                <dt className="text-xs font-semibold uppercase tracking-[0.18em] text-blue">
                   Email
                 </dt>
                 <dd className="mt-2 text-ink">
@@ -41,7 +41,7 @@ export default function ContactPage() {
                 </dd>
               </div>
               <div>
-                <dt className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-mid">
+                <dt className="text-xs font-semibold uppercase tracking-[0.18em] text-blue">
                   Phone
                 </dt>
                 <dd className="mt-2 text-ink-soft">
@@ -52,7 +52,7 @@ export default function ContactPage() {
                 </dd>
               </div>
               <div>
-                <dt className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-mid">
+                <dt className="text-xs font-semibold uppercase tracking-[0.18em] text-blue">
                   Location
                 </dt>
                 <dd className="mt-2 text-ink">

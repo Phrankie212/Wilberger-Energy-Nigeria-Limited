@@ -1,17 +1,20 @@
 @import "tailwindcss";
 
 :root {
-  --wenl-ink: #0c1f24;
-  --wenl-ink-soft: #2a3f45;
-  --wenl-teal: #0f4c4a;
-  --wenl-teal-mid: #1a6b66;
-  --wenl-teal-deep: #072b29;
-  --wenl-mist: #eef3f4;
-  --wenl-paper: #f5f8f9;
-  --wenl-line: #d3dfe2;
-  --wenl-accent: #c9922a;
-  --wenl-accent-deep: #a6741c;
-  --wenl-steel: #5d7a82;
+  /* Brand tokens from Figma WILBERGER (HOME PAGE 373:210) */
+  --wenl-navy: #103356;
+  --wenl-navy-deep: #0c2a47;
+  --wenl-navy-mid: #173f68;
+  --wenl-blue: #325f98;
+  --wenl-blue-bright: #255c9b;
+  --wenl-yellow: #fde92e;
+  --wenl-yellow-deep: #fdb903;
+  --wenl-ink: #0c2a47;
+  --wenl-ink-soft: #325f98;
+  --wenl-paper: #ffffff;
+  --wenl-mist: #ececec;
+  --wenl-line: #d7dee6;
+  --wenl-text-light: #f5f5f5;
   --wenl-white: #ffffff;
   --background: var(--wenl-paper);
   --foreground: var(--wenl-ink);
@@ -22,15 +25,18 @@
   --color-foreground: var(--foreground);
   --color-ink: var(--wenl-ink);
   --color-ink-soft: var(--wenl-ink-soft);
-  --color-teal: var(--wenl-teal);
-  --color-teal-mid: var(--wenl-teal-mid);
-  --color-teal-deep: var(--wenl-teal-deep);
+  --color-navy: var(--wenl-navy);
+  --color-navy-deep: var(--wenl-navy-deep);
+  --color-navy-mid: var(--wenl-navy-mid);
+  --color-blue: var(--wenl-blue);
+  --color-blue-bright: var(--wenl-blue-bright);
+  --color-yellow: var(--wenl-yellow);
+  --color-yellow-deep: var(--wenl-yellow-deep);
   --color-mist: var(--wenl-mist);
   --color-paper: var(--wenl-paper);
   --color-line: var(--wenl-line);
-  --color-accent: var(--wenl-accent);
-  --color-accent-deep: var(--wenl-accent-deep);
-  --color-steel: var(--wenl-steel);
+  --color-text-light: var(--wenl-text-light);
+  --color-steel: var(--wenl-blue);
   --font-display: "Syne", sans-serif;
   --font-sans: "Figtree", sans-serif;
 }
@@ -51,7 +57,7 @@ body {
 }
 
 ::selection {
-  background: color-mix(in srgb, var(--wenl-teal) 28%, white);
+  background: color-mix(in srgb, var(--wenl-yellow) 55%, white);
   color: var(--wenl-ink);
 }
 
@@ -61,9 +67,9 @@ body {
 
 .atmosphere {
   background:
-    radial-gradient(1200px 600px at 10% -10%, rgba(26, 107, 102, 0.12), transparent 60%),
-    radial-gradient(900px 500px at 100% 0%, rgba(201, 146, 42, 0.08), transparent 55%),
-    linear-gradient(180deg, #f5f8f9 0%, #eef3f4 48%, #f5f8f9 100%);
+    radial-gradient(1200px 600px at 10% -10%, rgba(50, 95, 152, 0.14), transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, rgba(253, 233, 46, 0.1), transparent 55%),
+    linear-gradient(180deg, #ffffff 0%, #ececec 48%, #ffffff 100%);
 }
 
 .hero-kenburns {
@@ -155,17 +161,17 @@ body {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  background: var(--wenl-accent);
+  background: var(--wenl-yellow);
   color: var(--wenl-ink);
   font-weight: 600;
   letter-spacing: 0.01em;
   padding: 0.9rem 1.4rem;
-  transition: background 0.25s ease, transform 0.25s ease;
+  transition: background 0.25s ease, color 0.25s ease;
 }
 
 .btn-primary:hover {
-  background: var(--wenl-accent-deep);
-  color: white;
+  background: var(--wenl-yellow-deep);
+  color: var(--wenl-navy-deep);
 }
 
 .btn-ghost {
@@ -173,7 +179,7 @@ body {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  border: 1px solid rgba(255, 255, 255, 0.45);
+  border: 2px solid rgba(255, 255, 255, 0.95);
   color: white;
   font-weight: 500;
   padding: 0.9rem 1.4rem;
@@ -182,7 +188,8 @@ body {
 
 .btn-ghost:hover {
   background: rgba(255, 255, 255, 0.1);
-  border-color: rgba(255, 255, 255, 0.8);
+  border-color: var(--wenl-yellow);
+  color: var(--wenl-yellow);
 }
 
 .btn-outline {
@@ -190,15 +197,15 @@ body {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  border: 1px solid var(--wenl-teal);
-  color: var(--wenl-teal);
+  border: 1px solid var(--wenl-navy);
+  color: var(--wenl-navy);
   font-weight: 600;
   padding: 0.85rem 1.3rem;
   transition: background 0.25s ease, color 0.25s ease;
 }
 
 .btn-outline:hover {
-  background: var(--wenl-teal);
+  background: var(--wenl-navy);
   color: white;
 }
 

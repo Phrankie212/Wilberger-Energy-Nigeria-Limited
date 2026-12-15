@@ -4,7 +4,8 @@ import { company, navItems } from "@/lib/content";
 
 export function Footer() {
   return (
-    <footer className="border-t border-line bg-teal-deep text-white">
+    <footer className="border-t border-white/10 bg-navy-deep text-white">
+      <div className="h-2 w-full bg-yellow" aria-hidden />
       <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 md:grid-cols-[1.2fr_1fr_1fr] md:px-8">
         <div>
           <Logo tone="light" />
@@ -16,7 +17,7 @@ export function Footer() {
         </div>
 
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/50">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-yellow">
             Navigate
           </p>
           <ul className="mt-4 space-y-2.5">
@@ -24,7 +25,7 @@ export function Footer() {
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  className="text-sm text-white/80 transition hover:text-white"
+                  className="text-sm text-white/80 transition hover:text-yellow"
                 >
                   {item.label}
                 </Link>
@@ -34,13 +35,13 @@ export function Footer() {
         </div>
 
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/50">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-yellow">
             Contact
           </p>
           <ul className="mt-4 space-y-2.5 text-sm text-white/80">
             <li>{company.address}</li>
             <li>
-              <a href={`mailto:${company.email}`} className="hover:text-white">
+              <a href={`mailto:${company.email}`} className="hover:text-yellow">
                 {company.email}
               </a>
             </li>
@@ -49,13 +50,13 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-5 text-xs text-white/45 md:flex-row md:items-center md:justify-between md:px-8">
+      <div className="border-t border-white/10 bg-mist text-ink">
+        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-5 text-xs text-ink-soft md:flex-row md:items-center md:justify-between md:px-8">
           <p>
             © {new Date().getFullYear()} {company.legalName}. All rights
             reserved.
           </p>
-          <p>{company.abbreviation} — Emerging energy infrastructure</p>
+          <p>Wilberger Energy — Emerging energy infrastructure</p>
         </div>
       </div>
     </footer>

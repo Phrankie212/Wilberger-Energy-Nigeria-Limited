@@ -76,7 +76,7 @@ export default function AboutPage() {
             ].map((item, index) => (
               <Reveal key={item.title} delay={index * 90}>
                 <article className="border-t border-line pt-6">
-                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-mid">
+                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-blue">
                     0{index + 1}
                   </p>
                   <h3 className="font-display mt-3 text-xl font-semibold text-ink">
@@ -92,7 +92,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-teal-deep text-white">
+      <section className="bg-navy-deep text-white">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-20 md:grid-cols-[1.1fr_0.9fr] md:px-8 md:py-28">
           <Reveal>
             <SectionHeading

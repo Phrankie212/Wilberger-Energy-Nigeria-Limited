@@ -33,14 +33,14 @@ export function ContactForm() {
           <input
             required
             name="name"
-            className="w-full border border-line bg-paper px-3 py-3 outline-none transition focus:border-teal"
+            className="w-full border border-line bg-paper px-3 py-3 outline-none transition focus:border-navy"
           />
         </label>
         <label className="block text-sm">
           <span className="mb-2 block font-medium text-ink">Organization</span>
           <input
             name="organization"
-            className="w-full border border-line bg-paper px-3 py-3 outline-none transition focus:border-teal"
+            className="w-full border border-line bg-paper px-3 py-3 outline-none transition focus:border-navy"
           />
         </label>
         <label className="block text-sm">
@@ -49,14 +49,14 @@ export function ContactForm() {
             required
             type="email"
             name="email"
-            className="w-full border border-line bg-paper px-3 py-3 outline-none transition focus:border-teal"
+            className="w-full border border-line bg-paper px-3 py-3 outline-none transition focus:border-navy"
           />
         </label>
         <label className="block text-sm">
           <span className="mb-2 block font-medium text-ink">Interest</span>
           <select
             name="interest"
-            className="w-full border border-line bg-paper px-3 py-3 outline-none transition focus:border-teal"
+            className="w-full border border-line bg-paper px-3 py-3 outline-none transition focus:border-navy"
             defaultValue="partnership"
           >
             <option value="partnership">Strategic partnership</option>
@@ -72,7 +72,7 @@ export function ContactForm() {
           required
           name="message"
           rows={5}
-          className="w-full border border-line bg-paper px-3 py-3 outline-none transition focus:border-teal"
+          className="w-full border border-line bg-paper px-3 py-3 outline-none transition focus:border-navy"
         />
       </label>
       <button type="submit" className="btn-primary mt-6">

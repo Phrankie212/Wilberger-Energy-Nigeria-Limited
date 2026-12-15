@@ -36,7 +36,7 @@ export default function SolutionsPage() {
             {solutions.map((item, index) => (
               <Reveal key={item.title} delay={index * 70}>
                 <article className="grid gap-4 border-t border-line py-10 md:grid-cols-[180px_1fr] md:gap-10">
-                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-teal-mid">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-blue">
                     Pillar 0{index + 1}
                   </p>
                   <div>
@@ -69,7 +69,7 @@ export default function SolutionsPage() {
               ].map((point) => (
                 <li
                   key={point}
-                  className="border-l-2 border-accent pl-4 text-ink-soft"
+                  className="border-l-2 border-yellow pl-4 text-ink-soft"
                 >
                   {point}
                 </li>

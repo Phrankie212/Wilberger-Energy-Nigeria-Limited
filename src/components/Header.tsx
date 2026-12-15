@@ -24,18 +24,17 @@ export function Header() {
   }, [pathname]);
 
   const solid = !isHome || scrolled || open;
-  const tone = solid ? "dark" : "light";
 
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
         solid
-          ? "border-b border-line/80 bg-paper/95 backdrop-blur-md"
+          ? "border-b border-white/10 bg-navy/95 backdrop-blur-md"
           : "bg-transparent"
       }`}
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-4 md:px-8">
-        <Logo tone={tone} />
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-3 md:px-8 md:py-4">
+        <Logo tone="light" />
 
         <nav className="hidden items-center gap-5 lg:flex xl:gap-6">
           {navItems.map((item) => {
@@ -48,9 +47,9 @@ export function Header() {
                 key={item.href}
                 href={item.href}
                 aria-current={current ? "page" : undefined}
-                className={`nav-link text-[0.78rem] font-medium tracking-[0.04em] ${
-                  solid ? "text-ink-soft hover:text-ink" : "text-white/85 hover:text-white"
-                } ${current ? (solid ? "text-ink" : "text-white") : ""}`}
+                className={`nav-link text-[0.78rem] font-medium tracking-[0.04em] text-white/85 hover:text-yellow ${
+                  current ? "text-yellow" : ""
+                }`}
               >
                 {item.label}
               </Link>
@@ -60,7 +59,7 @@ export function Header() {
 
         <button
           type="button"
-          className={`lg:hidden ${solid ? "text-ink" : "text-white"}`}
+          className="text-white lg:hidden"
           aria-expanded={open}
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((v) => !v)}
@@ -82,13 +81,13 @@ export function Header() {
       </div>
 
       {open && (
-        <div className="border-t border-line bg-paper px-5 py-6 lg:hidden">
+        <div className="border-t border-white/10 bg-navy px-5 py-6 lg:hidden">
           <nav className="flex flex-col gap-4">
             {navItems.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
-                className="font-display text-lg text-ink"
+                className="font-display text-lg text-white"
               >
                 {item.label}
               </Link>
