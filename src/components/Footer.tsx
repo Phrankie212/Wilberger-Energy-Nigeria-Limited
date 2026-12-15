@@ -50,8 +50,8 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-white/10 bg-mist text-ink">
-        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-5 text-xs text-ink-soft md:flex-row md:items-center md:justify-between md:px-8">
+      <div className="border-t border-white/10">
+        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-5 text-xs text-white/50 md:flex-row md:items-center md:justify-between md:px-8">
           <p>
             © {new Date().getFullYear()} {company.legalName}. All rights
             reserved.
