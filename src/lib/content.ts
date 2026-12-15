@@ -28,7 +28,7 @@ export const images = {
   about:
     "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1800&q=80",
   solutions:
-    "https://images.unsplash.com/photo-1473341308770-948dcc7ce3cd?auto=format&fit=crop&w=1800&q=80",
+    "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1800&q=80",
   technology:
     "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1800&q=80",
   projects:

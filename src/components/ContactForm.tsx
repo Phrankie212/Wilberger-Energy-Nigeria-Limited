@@ -15,8 +15,8 @@ export function ContactForm() {
       <div className="border border-line bg-white p-8 md:p-10">
         <p className="font-display text-2xl text-ink">Thank you</p>
         <p className="mt-3 text-ink-soft">
-          Your message has been captured locally for this preview. Connect a
-          mail or CRM endpoint to enable live delivery.
+          Thank you for reaching out. Our team will follow up using the contact
+          details you provided.
         </p>
       </div>
     );

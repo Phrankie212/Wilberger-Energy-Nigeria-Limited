@@ -13,7 +13,7 @@ export function Logo({
     <Link href="/" className={`group inline-flex items-center gap-3 ${color}`}>
       <span
         aria-hidden
-        className="relative grid h-10 w-10 place-items-center border border-current/30"
+        className="relative grid h-11 w-11 place-items-center border border-current/35"
       >
         <svg viewBox="0 0 40 40" className="h-7 w-7" fill="none">
           <path
@@ -32,11 +32,11 @@ export function Logo({
         </svg>
       </span>
       <span className="leading-tight">
-        <span className="font-display block text-[1.05rem] font-semibold tracking-[0.04em]">
+        <span className="font-display block text-[1.15rem] font-semibold tracking-[0.03em]">
           WILBERGER
         </span>
         {!compact && (
-          <span className="block text-[0.68rem] font-medium uppercase tracking-[0.22em] opacity-75">
+          <span className="block text-[0.72rem] font-medium uppercase tracking-[0.2em] opacity-80">
             Energy
           </span>
         )}
