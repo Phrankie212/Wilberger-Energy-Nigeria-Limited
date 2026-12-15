@@ -1,0 +1,217 @@
+@import "tailwindcss";
+
+:root {
+  --wenl-ink: #0c1f24;
+  --wenl-ink-soft: #2a3f45;
+  --wenl-teal: #0f4c4a;
+  --wenl-teal-mid: #1a6b66;
+  --wenl-teal-deep: #072b29;
+  --wenl-mist: #eef3f4;
+  --wenl-paper: #f5f8f9;
+  --wenl-line: #d3dfe2;
+  --wenl-accent: #c9922a;
+  --wenl-accent-deep: #a6741c;
+  --wenl-steel: #5d7a82;
+  --wenl-white: #ffffff;
+  --background: var(--wenl-paper);
+  --foreground: var(--wenl-ink);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-ink: var(--wenl-ink);
+  --color-ink-soft: var(--wenl-ink-soft);
+  --color-teal: var(--wenl-teal);
+  --color-teal-mid: var(--wenl-teal-mid);
+  --color-teal-deep: var(--wenl-teal-deep);
+  --color-mist: var(--wenl-mist);
+  --color-paper: var(--wenl-paper);
+  --color-line: var(--wenl-line);
+  --color-accent: var(--wenl-accent);
+  --color-accent-deep: var(--wenl-accent-deep);
+  --color-steel: var(--wenl-steel);
+  --font-display: "Syne", sans-serif;
+  --font-sans: "Figtree", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Figtree", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--wenl-teal) 28%, white);
+  color: var(--wenl-ink);
+}
+
+.font-display {
+  font-family: "Syne", sans-serif;
+}
+
+.atmosphere {
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(26, 107, 102, 0.12), transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, rgba(201, 146, 42, 0.08), transparent 55%),
+    linear-gradient(180deg, #f5f8f9 0%, #eef3f4 48%, #f5f8f9 100%);
+}
+
+.hero-kenburns {
+  animation: kenburns 22s ease-in-out infinite alternate;
+}
+
+@keyframes kenburns {
+  from {
+    transform: scale(1.05) translate3d(0, 0, 0);
+  }
+  to {
+    transform: scale(1.14) translate3d(-1.5%, -1%, 0);
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-rise {
+  animation: rise-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-rise-delay-1 {
+  animation: rise-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+}
+
+.animate-rise-delay-2 {
+  animation: rise-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
+}
+
+.animate-fade {
+  animation: fade-in 1.1s ease both;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link[aria-current="page"]::after {
+  transform: scaleX(1);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: var(--wenl-accent);
+  color: var(--wenl-ink);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  padding: 0.9rem 1.4rem;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.btn-primary:hover {
+  background: var(--wenl-accent-deep);
+  color: white;
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  color: white;
+  font-weight: 500;
+  padding: 0.9rem 1.4rem;
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.8);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 1px solid var(--wenl-teal);
+  color: var(--wenl-teal);
+  font-weight: 600;
+  padding: 0.85rem 1.3rem;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.btn-outline:hover {
+  background: var(--wenl-teal);
+  color: white;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-kenburns,
+  .animate-rise,
+  .animate-rise-delay-1,
+  .animate-rise-delay-2,
+  .animate-fade,
+  .reveal {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
