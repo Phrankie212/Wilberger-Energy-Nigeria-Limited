@@ -4,17 +4,16 @@ import { useEffect, useState } from "react";
 
 const WORDS = [
   "Unlocking",
+  "Advancing",
   "Harnessing",
   "Unleashing",
-  "Transforming",
-  "Advancing",
   "Accelerating",
-  "Maximising",
+  "Transforming",
 ] as const;
 
 const STATIC_TAIL = "the Value of Nigeria’s Natural Gas";
-const HOLD_MS = 2800;
-const TRANSITION_MS = 600;
+const HOLD_MS = 3000;
+const TRANSITION_MS = 650;
 
 export function AnimatedHeadline() {
   const [index, setIndex] = useState(0);
@@ -39,6 +38,7 @@ export function AnimatedHeadline() {
       timeoutId = window.setTimeout(() => {
         if (cancelled) return;
         setPhase("out");
+        // Swap the word near mid-fade so the loop feels continuous
         timeoutId = window.setTimeout(() => {
           if (cancelled) return;
           setIndex((current) => (current + 1) % WORDS.length);
@@ -69,6 +69,7 @@ export function AnimatedHeadline() {
             Accelerating
           </span>
           <span
+            key={word}
             className={`col-start-1 row-start-1 font-bold whitespace-nowrap text-[#FDE92E] ${
               reduceMotion
                 ? ""
