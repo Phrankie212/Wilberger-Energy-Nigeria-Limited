@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { AnimatedHeadline } from "@/components/AnimatedHeadline";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
 import { company, focusAreas, images, solutions } from "@/lib/content";
@@ -22,21 +23,7 @@ export default function HomePage() {
         </div>
 
         <div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-5 pb-16 pt-28 md:px-8 md:pb-20">
-          {/* Brand wordmark only — headline is separate copy below */}
-          <div className="animate-fade">
-            <Image
-              src={images.wordmark}
-              alt="Wilberger Energy"
-              width={644}
-              height={210}
-              priority
-              className="h-auto w-[min(88vw,26rem)] md:w-[32rem] lg:w-[36rem]"
-            />
-          </div>
-
-          <h1 className="animate-rise font-display mt-8 max-w-3xl text-2xl font-semibold leading-[1.15] tracking-tight text-text-light md:text-3xl lg:text-[2.35rem]">
-            {company.tagline}
-          </h1>
+          <AnimatedHeadline />
           <p className="animate-rise-delay-1 mt-5 max-w-2xl text-base leading-relaxed text-white/80 md:text-lg">
             {company.supporting}
           </p>

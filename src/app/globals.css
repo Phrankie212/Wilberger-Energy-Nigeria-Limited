@@ -209,13 +209,49 @@ body {
   color: white;
 }
 
+@keyframes hero-verb-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.45em);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hero-verb-out {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-0.35em);
+  }
+}
+
+.hero-verb-in {
+  animation-name: hero-verb-in;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-fill-mode: both;
+}
+
+.hero-verb-out {
+  animation-name: hero-verb-out;
+  animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  animation-fill-mode: both;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .hero-kenburns,
   .animate-rise,
   .animate-rise-delay-1,
   .animate-rise-delay-2,
   .animate-fade,
-  .reveal {
+  .reveal,
+  .hero-verb-in,
+  .hero-verb-out {
     animation: none !important;
     transition: none !important;
     opacity: 1 !important;
