@@ -7,8 +7,8 @@ const WORDS = [
   "Advancing",
   "Harnessing",
   "Unleashing",
-  "Accelerating",
   "Transforming",
+  "Accelerating",
 ] as const;
 
 const STATIC_TAIL = "the Value of Nigeria’s Natural Gas";
@@ -38,7 +38,6 @@ export function AnimatedHeadline() {
       timeoutId = window.setTimeout(() => {
         if (cancelled) return;
         setPhase("out");
-        // Swap the word near mid-fade so the loop feels continuous
         timeoutId = window.setTimeout(() => {
           if (cancelled) return;
           setIndex((current) => (current + 1) % WORDS.length);
@@ -62,30 +61,24 @@ export function AnimatedHeadline() {
       <span className="sr-only">
         {word} {STATIC_TAIL}
       </span>
-      <span className="inline" aria-hidden="true">
-        <span className="relative mr-[0.28em] inline-grid overflow-hidden align-baseline">
-          {/* Reserve width for the longest verb to prevent layout shift */}
-          <span className="invisible col-start-1 row-start-1 font-bold whitespace-nowrap">
-            Accelerating
-          </span>
-          <span
-            key={word}
-            className={`col-start-1 row-start-1 font-bold whitespace-nowrap text-[#FDE92E] ${
-              reduceMotion
-                ? ""
-                : phase === "in"
-                  ? "hero-verb-in"
-                  : "hero-verb-out"
-            }`}
-            style={
-              reduceMotion
-                ? undefined
-                : { animationDuration: `${TRANSITION_MS}ms` }
-            }
-          >
-            {word}
-          </span>
-        </span>
+      <span aria-hidden="true">
+        <span
+          key={word}
+          className={`inline-block font-bold text-[#FDE92E] ${
+            reduceMotion
+              ? ""
+              : phase === "in"
+                ? "hero-verb-in"
+                : "hero-verb-out"
+          }`}
+          style={
+            reduceMotion
+              ? undefined
+              : { animationDuration: `${TRANSITION_MS}ms` }
+          }
+        >
+          {word}
+        </span>{" "}
         <span>{STATIC_TAIL}</span>
       </span>
     </h1>
