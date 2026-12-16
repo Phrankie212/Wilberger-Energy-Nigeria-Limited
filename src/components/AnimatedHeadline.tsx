@@ -12,8 +12,8 @@ const WORDS = [
 ] as const;
 
 const STATIC_TAIL = "the Value of Nigeria’s Natural Gas";
-const HOLD_MS = 3000;
-const TRANSITION_MS = 650;
+const HOLD_MS = 1500;
+const TRANSITION_MS = 350;
 
 export function AnimatedHeadline() {
   const [index, setIndex] = useState(0);
