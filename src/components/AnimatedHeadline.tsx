@@ -58,15 +58,12 @@ export function AnimatedHeadline() {
   const word = WORDS[index];
 
   return (
-    <h1 className="animate-rise font-display max-w-5xl text-[clamp(2.25rem,5vw,4rem)] font-semibold leading-[1.12] tracking-tight text-text-light">
+    <h1 className="animate-rise font-display max-w-6xl text-balance text-[clamp(2.25rem,5vw,4rem)] font-semibold leading-[1.12] tracking-tight text-text-light">
       <span className="sr-only">
         {word} {STATIC_TAIL}
       </span>
-      <span
-        className="inline-flex max-w-full flex-wrap items-baseline gap-x-[0.28em]"
-        aria-hidden="true"
-      >
-        <span className="relative inline-grid overflow-hidden align-baseline">
+      <span className="inline" aria-hidden="true">
+        <span className="relative mr-[0.28em] inline-grid overflow-hidden align-baseline">
           {/* Reserve width for the longest verb to prevent layout shift */}
           <span className="invisible col-start-1 row-start-1 font-bold whitespace-nowrap">
             Accelerating
@@ -88,7 +85,7 @@ export function AnimatedHeadline() {
             {word}
           </span>
         </span>
-        <span className="min-w-0">{STATIC_TAIL}</span>
+        <span>{STATIC_TAIL}</span>
       </span>
     </h1>
   );
